@@ -1,0 +1,31 @@
+import { StyleSheet } from 'react-native';
+import { colors, radius, spacing } from '../../constants/theme';
+
+export const styles = StyleSheet.create({
+  screen: { flex: 1, backgroundColor: colors.background },
+  content: { paddingBottom: 48 },
+  center: { flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.background, padding: spacing.lg },
+  error: { color: colors.danger, textAlign: 'center' },
+  hero: { height: 280, position: 'relative' },
+  heroImage: { width: '100%', height: '100%' },
+  gradient: StyleSheet.absoluteFill,
+  body: { paddingHorizontal: spacing.md, marginTop: -40 },
+  kicker: { color: colors.accent, fontWeight: '800', fontSize: 12, letterSpacing: 1, textTransform: 'uppercase' },
+  title: { color: colors.text, fontSize: 34, lineHeight: 40, fontWeight: '900', marginTop: spacing.sm, marginBottom: spacing.md },
+  scoreRow: { flexDirection: 'row', gap: spacing.sm, marginBottom: spacing.lg, flexWrap: 'wrap' },
+  scorePill: { flexDirection: 'row', gap: 6, alignItems: 'center', backgroundColor: colors.surfaceLight, paddingHorizontal: 12, paddingVertical: 8, borderRadius: radius.round },
+  scoreText: { color: colors.text, fontWeight: '700' },
+  metaPill: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 12, paddingVertical: 8, borderRadius: radius.round, borderWidth: 1, borderColor: colors.accent },
+  metaText: { color: colors.accent, fontWeight: '900' },
+  metaLabel: { color: colors.textMuted },
+  favoriteButton: { backgroundColor: colors.danger },
+  heartHint: { flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: spacing.sm, marginTop: spacing.sm },
+  hintText: { color: colors.textMuted, fontSize: 12 },
+  sectionTitle: { color: colors.text, fontSize: 21, fontWeight: '800', marginTop: spacing.xl, marginBottom: spacing.sm },
+  description: { color: '#CBD5E1', fontSize: 15, lineHeight: 24 },
+  infoCard: { borderRadius: radius.md, backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border, paddingHorizontal: spacing.md },
+  infoRow: { paddingVertical: spacing.md, borderBottomWidth: 1, borderBottomColor: colors.border },
+  infoRowLast: { borderBottomWidth: 0 },
+  infoLabel: { color: colors.textMuted, fontSize: 12, marginBottom: 5, textTransform: 'uppercase', letterSpacing: 0.7 },
+  infoValue: { color: colors.text, fontSize: 15, fontWeight: '600', lineHeight: 21 },
+});
